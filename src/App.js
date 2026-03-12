@@ -20,7 +20,7 @@ const App = () => {
   const pillars = [
     {
       id: 0,
-      title: "Strategy & Vision",
+      title: "Strategy & Vision บริษัท",
       icon: <Brain className="w-6 h-6" />,
       color: "bg-blue-600",
       lightColor: "bg-blue-50",
